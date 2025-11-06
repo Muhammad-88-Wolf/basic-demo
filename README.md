@@ -1,2 +1,3 @@
 # basic-demo
-This is a my first repository in Git.
+This is my first repository in Git.
+Author-Muhammad
