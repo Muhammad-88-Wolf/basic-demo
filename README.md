@@ -1,3 +1,4 @@
 # basic-demo
 This is my first repository in Git.
-Author-Muhammad
+Author-Muhammad(GPGC Kohat)
+khan

@@ -1,0 +1,57 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign Up</title>
+<style>
+:root{--bg:#f6f8fa;--card:#fff;--accent:#5b8def;--muted:#6b7280}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+.form-card{background:var(--card);padding:32px;border-radius:12px;box-shadow:0 6px 30px rgba(18,28,45,0.08);width:380px}
+h2{margin:0 0 8px 0;font-size:20px;color:#111827}
+p.lead{margin:0 0 20px 0;color:var(--muted);font-size:13px}
+.field{margin-bottom:14px}
+label{display:block;font-size:13px;color:#374151;margin-bottom:6px}
+input[type="text"],input[type="email"],input[type="password"]{width:100%;padding:10px 12px;border:1px solid #e6e9ef;border-radius:8px;background:#fff;font-size:14px;outline:none}
+input[type="text"]:focus,input[type="email"]:focus,input[type="password"]:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(91,141,239,0.12)}
+.checkbox-row{display:flex;align-items:center;gap:8px;font-size:13px;color:#374151;margin-bottom:16px}
+button[type="submit"]{width:100%;padding:10px 12px;background:var(--accent);color:#fff;border:none;border-radius:8px;font-weight:600;cursor:pointer}
+button[type="submit"]:hover{filter:brightness(0.95)}
+.small{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+a.link{color:var(--accent);text-decoration:none}
+@media (max-width:420px){.form-card{width:92%;padding:20px}}
+</style>
+</head>
+<body>
+<main class="form-card" role="main">
+  <h2>Create your account</h2>
+  <p class="lead">Sign up to get started — it takes less than a minute.</p>
+  <form onsubmit="event.preventDefault(); alert('Submitted');" novalidate>
+    <div class="field">
+      <label for="name">Full name</label>
+      <input id="name" name="name" type="text" required placeholder="Jane Doe">
+    </div>
+    <div class="field">
+      <label for="email">Email address</label>
+      <input id="email" name="email" type="email" required placeholder="you@example.com">
+    </div>
+    <div class="field">
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" required placeholder="••••••••">
+    </div>
+    <div class="field">
+      <label for="confirm">Confirm password</label>
+      <input id="confirm" name="confirm" type="password" required placeholder="••••••••">
+    </div>
+    <div class="checkbox-row">
+      <input id="terms" name="terms" type="checkbox" required>
+      <label for="terms" style="margin:0">I agree to the <a class="link" href="#">terms</a></label>
+    </div>
+    <button type="submit">Create account</button>
+  </form>
+  <p class="small">Already have an account? <a class="link" href="#">Sign in</a></p>
+</main>
+</body>
+</html>
